@@ -16,4 +16,5 @@ class Mascota(models.Model):
     
 
     def __str__(self):
-        return f"{self.especie.nombre} {self.peso} ({self.chip})"S
+        return f"{self.especie.nombre} {self.peso} ({self.chip})"
+    

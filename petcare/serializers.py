@@ -1,5 +1,5 @@
 from rest_framework import serializers
-from .models import Especie, Marca, Mascota, Vehiculo
+from .models import Especie,Mascota
 
 class EspecieSerializer(serializers.ModelSerializer):
     class Meta:

@@ -1,0 +1,27 @@
+{
+	"info": {
+		"_postman_id": "b43c8e24-185f-414f-a608-1b2d65020947",
+		"name": "examen",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "44934524",
+		"_collection_link": "https://juank-1837690.postman.co/workspace/Juank's-Workspace~7eb6b72d-b797-4a2e-8c6a-8e40bb1654b3/collection/44934524-b43c8e24-185f-414f-a608-1b2d65020947?action=share&source=collection_link&creator=44934524"
+	},
+	"item": [
+		{
+			"name": "pet",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
